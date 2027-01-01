@@ -14,8 +14,11 @@ public final class ModTabs {
         .title(Component.translatable("itemGroup.hpmod.wizarding"))
         .icon(() -> new ItemStack(ModItems.WAND.get()))
         .displayItems((parameters, output) -> {
-            output.accept(ModItems.WAND.get()); output.accept(ModItems.SPELLBOOK.get());
-            output.accept(ModItems.PHOENIX_FEATHER.get()); output.accept(ModItems.ENCHANTED_PARCHMENT.get());
+            output.accept(ModItems.WAND.get());
+            output.accept(ModItems.SPELLBOOK.get());
+            output.accept(ModItems.PHOENIX_FEATHER.get());
+            output.accept(ModItems.ENCHANTED_PARCHMENT.get());
+            output.accept(ModItems.ARCANE_RUNE.get());
         }).build());
     private ModTabs() {}
 }

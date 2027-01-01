@@ -10,5 +10,6 @@
   "spell.hpmod.revelio": "Revelio",
   "spell.hpmod.protego": "Protego",
   "block.hpmod.arcane_rune": "Arcane Rune Block",
-  "item.hpmod.arcane_rune": "Arcane Rune Block"
+  "item.hpmod.arcane_rune": "Arcane Rune Block",
+  "spell.hpmod.accio": "Accio"
 }

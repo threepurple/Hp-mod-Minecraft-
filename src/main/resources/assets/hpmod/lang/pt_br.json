@@ -11,5 +11,10 @@
   "spell.hpmod.protego": "Protego",
   "block.hpmod.arcane_rune": "Bloco de Runa Arcana",
   "item.hpmod.arcane_rune": "Bloco de Runa Arcana",
-  "spell.hpmod.accio": "Accio"
+  "spell.hpmod.accio": "Accio",
+  "dialogue.hpmod.prologue.narration": "§5§lPRÓLOGO  •  O CHAMADO§r\n§7Uma carta sem remetente espera por você...§r",
+  "dialogue.hpmod.prologue.stranger": "§6Voz desconhecida: §fFinalmente. A marca arcana reagiu à sua presença.",
+  "dialogue.hpmod.prologue.player": "§bVocê: §fQuem está aí? E o que é esta marca?",
+  "dialogue.hpmod.prologue.stranger_reply": "§6Voz desconhecida: §fAs respostas estão escondidas além dos portões. Encontre a primeira runa.",
+  "dialogue.hpmod.prologue.final": "§5§lFIM DO PRÓLOGO§r §7• Sua jornada acaba de começar."
 }

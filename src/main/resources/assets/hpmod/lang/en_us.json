@@ -11,5 +11,10 @@
   "spell.hpmod.protego": "Protego",
   "block.hpmod.arcane_rune": "Arcane Rune Block",
   "item.hpmod.arcane_rune": "Arcane Rune Block",
-  "spell.hpmod.accio": "Accio"
+  "spell.hpmod.accio": "Accio",
+  "dialogue.hpmod.prologue.narration": "§5§lPROLOGUE  •  THE CALLING§r\n§7An unsigned letter is waiting for you...§r",
+  "dialogue.hpmod.prologue.stranger": "§6Unknown voice: §fAt last. The arcane mark has responded to your presence.",
+  "dialogue.hpmod.prologue.player": "§bYou: §fWho's there? And what is this mark?",
+  "dialogue.hpmod.prologue.stranger_reply": "§6Unknown voice: §fThe answers lie beyond the gates. Find the first rune.",
+  "dialogue.hpmod.prologue.final": "§5§lEND OF PROLOGUE§r §7• Your journey has just begun."
 }

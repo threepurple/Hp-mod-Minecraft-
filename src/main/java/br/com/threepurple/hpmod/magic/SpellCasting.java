@@ -4,10 +4,12 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import br.com.threepurple.hpmod.registry.ModItems;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.phys.Vec3;
 
 public final class SpellCasting {
     private static final Map<UUID, Long> LAST_CAST = new ConcurrentHashMap<>();
@@ -32,6 +34,18 @@ public final class SpellCasting {
                 MobEffects.GLOWING, 20 * 8, 0, false, true, true));
             case PROTEGO -> player.addEffect(new MobEffectInstance(
                 MobEffects.DAMAGE_RESISTANCE, 20 * 5, 0, false, true, true));
+            case ACCIO -> {
+                var items = player.level().getEntitiesOfClass(
+                    ItemEntity.class, player.getBoundingBox().inflate(8.0D),
+                    item -> item.isAlive() && !item.hasPickUpDelay()
+                );
+                for (ItemEntity item : items) {
+                    Vec3 pull = player.position().add(0.0D, 0.6D, 0.0D)
+                        .subtract(item.position()).normalize().scale(0.42D);
+                    item.setDeltaMovement(item.getDeltaMovement().scale(0.35D).add(pull));
+                    item.hurtMarked = true;
+                }
+            }
         }
         player.level().broadcastEntityEvent(player, (byte) (spell.ordinal() + 1));
         return true;

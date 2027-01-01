@@ -1,1 +1,12 @@
-{"itemGroup.hpmod.wizarding":"Wizarding World","item.hpmod.wand":"Wand","item.hpmod.spellbook":"Spellbook","item.hpmod.phoenix_feather":"Phoenix Feather","item.hpmod.enchanted_parchment":"Enchanted Parchment"}
+{
+  "itemGroup.hpmod.wizarding": "Wizarding World",
+  "item.hpmod.wand": "Wand",
+  "item.hpmod.spellbook": "Spellbook",
+  "item.hpmod.phoenix_feather": "Phoenix Feather",
+  "item.hpmod.enchanted_parchment": "Enchanted Parchment",
+  "message.hpmod.spell_selected": "Selected spell: %s",
+  "spell.hpmod.lumos": "Lumos",
+  "spell.hpmod.nox": "Nox",
+  "spell.hpmod.revelio": "Revelio",
+  "spell.hpmod.protego": "Protego"
+}

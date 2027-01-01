@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="hpmod"
+version="${file.jarVersion}"
+displayName="HP: The Wizarding Journey"
+authors="ThreePurple"
+description='''A fan-made Minecraft wizarding adventure with original story content.'''
+[[dependencies.hpmod]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.hpmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

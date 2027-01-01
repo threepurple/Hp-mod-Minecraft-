@@ -8,5 +8,7 @@
   "spell.hpmod.lumos": "Lumos",
   "spell.hpmod.nox": "Nox",
   "spell.hpmod.revelio": "Revelio",
-  "spell.hpmod.protego": "Protego"
+  "spell.hpmod.protego": "Protego",
+  "block.hpmod.arcane_rune": "Arcane Rune Block",
+  "item.hpmod.arcane_rune": "Arcane Rune Block"
 }
